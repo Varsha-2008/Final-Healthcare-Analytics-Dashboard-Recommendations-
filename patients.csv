@@ -1,0 +1,81 @@
+patient_id,age,gender,city,department,condition,admission_date,length_of_stay,billing_amount,follow_up_status,readmitted_30_days
+P001,32,Female,Salem,Orthopedics,Diabetes,2026-11-24,3,51765,Completed,Yes
+P002,72,Female,Chennai,Cardiology,Diabetes,2026-10-30,4,36618,Scheduled,Yes
+P003,43,Male,Coimbatore,Pediatrics,Fracture,2026-10-15,5,56546,Completed,Yes
+P004,61,Male,Coimbatore,Orthopedics,Asthma,2026-08-05,2,9578,Pending,Yes
+P005,62,Male,Chennai,Pediatrics,Fracture,2026-07-03,2,63943,Pending,Yes
+P006,55,Male,Trichy,Orthopedics,Migraine,2026-10-10,2,6503,Scheduled,Yes
+P007,28,Female,Chennai,Pediatrics,Asthma,2026-05-29,8,45160,Pending,Yes
+P008,63,Female,Salem,Cardiology,Fracture,2026-07-09,11,14715,Scheduled,Yes
+P009,77,Male,Salem,General Medicine,Diabetes,2026-03-25,11,24752,Completed,Yes
+P010,58,Male,Salem,Cardiology,Diabetes,2026-01-17,10,60933,Scheduled,No
+P011,81,Male,Madurai,Orthopedics,Asthma,2026-04-19,3,19662,Scheduled,No
+P012,72,Male,Salem,Orthopedics,Diabetes,2026-10-27,9,35843,Completed,Yes
+P013,37,Female,Madurai,General Medicine,Hypertension,2026-02-26,7,28509,Scheduled,No
+P014,50,Female,Chennai,General Medicine,Asthma,2026-09-28,11,25793,Completed,No
+P015,38,Male,Chennai,Neurology,Fracture,2026-08-11,3,36771,Completed,No
+P016,82,Female,Coimbatore,Neurology,Diabetes,2026-11-24,9,54528,Scheduled,Yes
+P017,59,Male,Chennai,Cardiology,Asthma,2026-11-03,5,19192,Completed,Yes
+P018,28,Female,Madurai,Cardiology,Fracture,2026-10-18,3,11914,Scheduled,No
+P019,39,Male,Trichy,General Medicine,Cardiac Care,2026-10-09,4,64377,Scheduled,Yes
+P020,69,Male,Madurai,General Medicine,Cardiac Care,2026-06-09,2,19746,Completed,Yes
+P021,20,Female,Trichy,Orthopedics,Hypertension,2026-06-23,2,49889,Scheduled,Yes
+P022,26,Female,Salem,Cardiology,Fracture,2026-04-28,4,21750,Scheduled,No
+P023,34,Male,Coimbatore,Pediatrics,Cardiac Care,2026-04-20,4,9681,Completed,No
+P024,72,Male,Madurai,Cardiology,Migraine,2026-07-01,11,45848,Completed,Yes
+P025,61,Female,Coimbatore,Orthopedics,Diabetes,2026-07-26,9,32900,Completed,No
+P026,53,Male,Coimbatore,Cardiology,Cardiac Care,2026-04-04,9,9916,Completed,Yes
+P027,48,Female,Madurai,Pediatrics,Cardiac Care,2026-02-17,4,60165,Pending,Yes
+P028,66,Female,Madurai,Neurology,Cardiac Care,2026-03-26,5,31222,Scheduled,No
+P029,42,Male,Coimbatore,Cardiology,Fracture,2026-03-21,12,39033,Completed,No
+P030,24,Male,Trichy,General Medicine,Diabetes,2026-01-30,1,36781,Completed,Yes
+P031,26,Female,Madurai,Cardiology,Fracture,2026-02-05,4,41440,Scheduled,Yes
+P032,28,Male,Trichy,General Medicine,Fracture,2026-11-14,6,64756,Pending,Yes
+P033,48,Male,Madurai,Orthopedics,Migraine,2026-06-10,11,23160,Pending,No
+P034,19,Male,Trichy,General Medicine,Hypertension,2026-02-07,2,38734,Completed,No
+P035,62,Female,Coimbatore,Neurology,Asthma,2026-03-09,3,32216,Scheduled,No
+P036,85,Female,Trichy,Neurology,Migraine,2026-11-10,2,61048,Completed,No
+P037,31,Female,Salem,Neurology,Fracture,2026-03-01,4,50529,Pending,Yes
+P038,51,Male,Salem,Cardiology,Hypertension,2026-11-21,11,31259,Pending,Yes
+P039,60,Female,Salem,Orthopedics,Migraine,2026-01-02,8,39654,Scheduled,No
+P040,19,Female,Chennai,Orthopedics,Fracture,2026-10-15,1,58196,Pending,Yes
+P041,34,Female,Salem,Neurology,Hypertension,2026-08-09,6,17267,Scheduled,Yes
+P042,63,Male,Trichy,Orthopedics,Diabetes,2026-02-22,3,55921,Completed,No
+P043,40,Male,Madurai,Orthopedics,Asthma,2026-01-13,3,55101,Scheduled,Yes
+P044,22,Male,Coimbatore,Orthopedics,Cardiac Care,2026-07-15,6,23500,Completed,Yes
+P045,42,Male,Salem,Neurology,Hypertension,2026-01-13,5,26512,Scheduled,No
+P046,60,Female,Chennai,Neurology,Diabetes,2026-10-02,10,20897,Completed,Yes
+P047,73,Male,Salem,Pediatrics,Fracture,2026-11-02,9,11078,Pending,Yes
+P048,23,Male,Chennai,General Medicine,Fracture,2026-05-11,11,50648,Scheduled,Yes
+P049,73,Female,Salem,General Medicine,Asthma,2026-07-06,11,59075,Completed,No
+P050,57,Male,Salem,Pediatrics,Migraine,2026-09-17,5,39833,Completed,Yes
+P051,66,Female,Trichy,General Medicine,Asthma,2026-08-04,7,39409,Completed,No
+P052,44,Male,Trichy,General Medicine,Migraine,2026-05-27,6,33973,Pending,No
+P053,83,Male,Coimbatore,Cardiology,Asthma,2026-04-20,9,47006,Scheduled,No
+P054,48,Male,Coimbatore,Orthopedics,Diabetes,2026-02-17,1,6528,Completed,No
+P055,27,Male,Madurai,General Medicine,Diabetes,2026-11-09,12,49136,Pending,No
+P056,49,Female,Chennai,Cardiology,Cardiac Care,2026-07-24,4,15026,Scheduled,No
+P057,49,Female,Madurai,Orthopedics,Cardiac Care,2026-01-26,11,38308,Scheduled,No
+P058,82,Male,Trichy,Pediatrics,Diabetes,2026-08-15,12,59958,Pending,No
+P059,49,Male,Trichy,Pediatrics,Migraine,2026-05-13,4,21496,Pending,Yes
+P060,48,Male,Salem,Neurology,Fracture,2026-05-27,2,12568,Completed,Yes
+P061,37,Female,Chennai,Pediatrics,Cardiac Care,2026-07-16,6,39060,Pending,No
+P062,44,Male,Madurai,General Medicine,Migraine,2026-02-01,1,59646,Scheduled,No
+P063,18,Male,Salem,Pediatrics,Cardiac Care,2026-09-02,9,52489,Scheduled,Yes
+P064,46,Male,Madurai,Pediatrics,Hypertension,2026-09-07,7,25528,Scheduled,No
+P065,77,Female,Trichy,General Medicine,Hypertension,2026-03-26,7,42290,Scheduled,Yes
+P066,72,Female,Madurai,Orthopedics,Hypertension,2026-02-12,5,28344,Pending,Yes
+P067,59,Male,Madurai,Neurology,Cardiac Care,2026-08-21,5,58216,Completed,No
+P068,24,Male,Coimbatore,Cardiology,Migraine,2026-01-10,1,52929,Completed,Yes
+P069,20,Female,Coimbatore,Orthopedics,Cardiac Care,2026-04-13,11,10996,Scheduled,Yes
+P070,50,Male,Coimbatore,General Medicine,Fracture,2026-08-27,12,50578,Completed,Yes
+P071,31,Female,Salem,General Medicine,Migraine,2026-06-09,7,29495,Scheduled,Yes
+P072,49,Female,Salem,General Medicine,Hypertension,2026-02-08,10,54790,Completed,No
+P073,72,Male,Chennai,General Medicine,Migraine,2026-09-30,6,4329,Pending,No
+P074,73,Male,Madurai,Orthopedics,Cardiac Care,2026-02-24,3,51590,Scheduled,No
+P075,79,Male,Madurai,General Medicine,Asthma,2026-11-12,6,59317,Completed,Yes
+P076,75,Female,Madurai,General Medicine,Fracture,2026-05-23,11,28337,Pending,Yes
+P077,59,Female,Madurai,Orthopedics,Asthma,2026-09-11,5,25804,Pending,No
+P078,19,Female,Chennai,Orthopedics,Migraine,2026-10-12,7,35519,Scheduled,Yes
+P079,80,Male,Chennai,Cardiology,Asthma,2026-09-01,4,30002,Scheduled,Yes
+P080,65,Male,Trichy,General Medicine,Asthma,2026-06-06,7,52385,Scheduled,No
